@@ -1,49 +1,40 @@
 package Labirinto;
 
-// Roda os casos de teste
+import static Labirinto.CacadorDeTesouros.acharCaminho;
+
 public class Main {
     public static void main(String[] args) {
-        System.out.println("=== Caso 1: caminho direto para a saída ===");
-        testar(new Labirinto(
+        // Caso 1: caminho direto
+        Labirinto labirinto = new Labirinto(
                 "S . . # # #",
                 "# # . # # #",
                 "# # . . # #",
                 "# # # . # #",
                 "# # # . . E",
-                "# # # # # #"));
+                "# # # # # #");
+        acharCaminho(labirinto);
+        System.out.println();
 
-        System.out.println("=== Caso 2: múltiplos tesouros (rota gulosa) ===");
-        testar(new Labirinto(
+        // Caso 2: vários tesouros
+        labirinto = new Labirinto(
                 "S . . # . .",
                 "# # . # . #",
                 ". . . . T .",
                 ". # # # . #",
                 ". . T . . #",
                 ". # # # # #",
-                "E # # # # #"));
+                "E # # # # #");
+        acharCaminho(labirinto);
+        System.out.println();
 
-        System.out.println("=== Caso 3: labirinto sem saída ===");
-        testar(new Labirinto(
+        // Caso 3: sem saída
+        labirinto = new Labirinto(
                 "S . . # . .",
                 "# # . # . #",
                 ". . . . T .",
                 ". # # # # #",
                 ". . T . # E",
-                "# # # # # #"));
-
-        System.out.println("=== Caso extra: labirinto do enunciado ===");
-        testar(new Labirinto(
-                "S . . # . .",
-                "# # . # . #",
-                ". . . . T .",
-                ". # # # . #",
-                ". . T . . E",
-                "# # # # # #"));
-    }
-
-    private static void testar(Labirinto labirinto) {
-        labirinto.imprimir();
-        new CacadorDeTesouros(labirinto).acharCaminho();
-        System.out.println();
+                "# # # # # #");
+        acharCaminho(labirinto);
     }
 }
