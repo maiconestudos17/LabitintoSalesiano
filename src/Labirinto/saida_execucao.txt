@@ -1,8 +1,5 @@
-Como executar:
-  javac -encoding UTF-8 -d out src/Labirinto/*.java
-  java -cp out Labirinto.Main
-
-Saída:
+Arquivo de execução do labirinto
+Saída do programa:
 
 Caminho percorrido: S → (0,1) → (0,2) → (1,2) → (2,2) → (2,3) → (3,3) → (4,3) → (4,4) → E
 Tesouros coletados: 0
