@@ -10,7 +10,7 @@ public class Main {
                 "# # . # # #",
                 "# # . . # #",
                 "# # # . # #",
-                "# # # . . E",
+                "# # # . E #",
                 "# # # # # #");
         acharCaminho(labirinto);
         System.out.println();
@@ -22,7 +22,6 @@ public class Main {
                 ". . . . T .",
                 ". # # # . #",
                 ". . T . . #",
-                ". # # # # #",
                 "E # # # # #");
         acharCaminho(labirinto);
         System.out.println();

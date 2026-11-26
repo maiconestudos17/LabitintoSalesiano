@@ -44,9 +44,9 @@ public class CacadorDeTesouros {
             atual = tesouros[escolhido];
         }
 
-        // Vai para a saída (a última posição é o E)
+        // Vai para a saída e marca o E no final
         int[][] ateSaida = lab.menorCaminho(atual, saida);
-        for (int i = 1; i < ateSaida.length - 1; i++) {
+        for (int i = 1; i < ateSaida.length; i++) {
             percurso += " → (" + ateSaida[i][0] + "," + ateSaida[i][1] + ")";
         }
         percurso += " → E";
