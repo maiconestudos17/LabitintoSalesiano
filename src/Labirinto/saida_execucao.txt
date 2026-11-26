@@ -1,0 +1,13 @@
+Como executar:
+  javac -encoding UTF-8 -d out src/Labirinto/*.java
+  java -cp out Labirinto.Main
+
+Saída:
+
+Caminho percorrido: S → (0,1) → (0,2) → (1,2) → (2,2) → (2,3) → (3,3) → (4,3) → (4,4) → E
+Tesouros coletados: 0
+
+Caminho percorrido: S → (0,1) → (0,2) → (1,2) → (2,2) → (2,3) → (2,4) → T → (3,4) → (4,4) → (4,3) → (4,2) → T → (4,1) → (4,0) → (5,0) → E
+Tesouros coletados: 2
+
+Não há saída possível!
